@@ -1,0 +1,206 @@
+BEGIN:VCALENDAR
+PRODID:-//Microsoft Corporation//Outlook 11.0 MIMEDIR//EN
+VERSION:2.0
+METHOD:PUBLISH
+X-WR-CALNAME:JeffMed
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+SUMMARY:CBL: (Groups D101-D115) Biven
+LOCATION:Details provided in Canvas
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J4XMCyuxKc8sf4WkWs%2fowJHEf65GuoJjB4Ml3IMdNlf0dcAlVMsO9RE
+DTSTART;TZID=GMT:20270104T150000Z
+DTEND;TZID=GMT:20270104T170000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J4XMCyuxKc8sf4WkWs%2fowJHEf65GuoJjB5MGe0HhNf%2bYA%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CBL: (Groups D101-D115) Biven
+LOCATION:Details provided in Canvas
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J528hiiNO49BibW7pqS6NHQly%2bOfHBcG5LEQJXCyx%2fhDLVoXqwyZYWb
+DTSTART;TZID=GMT:20270106T150000Z
+DTEND;TZID=GMT:20270106T170000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J528hiiNO49BibW7pqS6NHQly%2bOfHBcG5J1hvnyIFzhvA%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CS Session #2: MSK Exam - Deliberate Practice (Groups C1-C7)
+LOCATION:Rector CSSC, Hamilton Bldg., 3rd & 4th Floors
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J7%2fR1OYD%2fy14brj0IcNsxPGcDcuXgTgOrV45UTjMdrVEtf6SQHDqna2
+DTSTART;TZID=GMT:20270107T180000Z
+DTEND;TZID=GMT:20270107T210000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J7%2fR1OYD%2fy14brj0IcNsxPGcDcuXgTgOrUM0IV5NDd36w%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Quiz & Review
+LOCATION:Details provided in Canvas
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J7KIcVIec6DqzbS7Ef4XKabyAGfTNX5wmicr5BJ21giIC4Rl%2b5OyOx%2b
+DTSTART;TZID=GMT:20270108T140000Z
+DTEND;TZID=GMT:20270108T150000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J7KIcVIec6DqzbS7Ef4XKabyAGfTNX5wmi%2b%2fQDh2Wtf0Q%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CBL: (Groups D101-D115) Grima Part I
+LOCATION:Details provided in Canvas
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J5TUr3P7sVBpL3t0I10KY%2bP0sca%2bIuWqsHxxu3mvhmz%2f2zlYnv%2bUODN
+DTSTART;TZID=GMT:20270111T150000Z
+DTEND;TZID=GMT:20270111T170000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J5TUr3P7sVBpL3t0I10KY%2bP0sca%2bIuWqsE4uJyodXR6iw%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CSSG-2 (Groups C1-C15) #6 End of Course Reflection/Feedback
+LOCATION:Details provided in Canvas
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J5cCgAKA%2blYBMAeu3g5f61Zq1FJ8EtOH0JbIIEZSEb1VfxjDkBnojvv
+DTSTART;TZID=GMT:20270112T180000Z
+DTEND;TZID=GMT:20270112T200000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J5cCgAKA%2blYBMAeu3g5f61Zq1FJ8EtOH0I7NXgyJ%2fOjIw%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CBL: (Groups D101-D115) Grima Part I
+LOCATION:Details provided in Canvas
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J6RcvVOFEFzF%2b0k3qvB%2fxECt4TDbi041WmtcB0RVspio8IARp2RLhHu
+DTSTART;TZID=GMT:20270113T150000Z
+DTEND;TZID=GMT:20270113T170000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J6RcvVOFEFzF%2b0k3qvB%2fxECt4TDbi041WmCCMgX5DnVjA%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Quiz & Review
+LOCATION:Details provided in Canvas
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J6Zn2QZ32%2bGNCex3EDUWjOZGbwf2BXtKMbP2Kk5u6%2bwm49NbCFSfCx5
+DTSTART;TZID=GMT:20270115T140000Z
+DTEND;TZID=GMT:20270115T150000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J6Zn2QZ32%2bGNCex3EDUWjOZGbwf2BXtKMY6kc7JxMtCtA%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HSS: Patient Panel - Connective Tissue Disease (MANDATORY)
+LOCATION:Connelly Aud., Hamilton Bldg., 1st Floor
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J6tLqNv01NO5qf7mWRLF0cJXlp9o8ze%2b1v%2fnIpGv%2b%2fMdcdnkOpn7daP
+DTSTART;TZID=GMT:20270119T160000Z
+DTEND;TZID=GMT:20270119T170000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J6tLqNv01NO5qf7mWRLF0cJXlp9o8ze%2b1tabXVElK979g%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CBL: (Groups D101-D115) Grima Part II
+LOCATION:Details provided in Canvas
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J6rfBKv2V3upUOiB3dbz66z1sBAw3b1GDar0afbgV9NsU4iEv%2fgwQiu
+DTSTART;TZID=GMT:20270120T150000Z
+DTEND;TZID=GMT:20270120T170000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J6rfBKv2V3upUOiB3dbz66z1sBAw3b1GDbcG0w8CXP3NA%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Quiz & Review
+LOCATION:Details provided in Canvas
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J554kFjV%2fthU25nNkdJAAAy3CXPtzD2DREk8UYuhhcHEgKRUZBl668n
+DTSTART;TZID=GMT:20270122T140000Z
+DTEND;TZID=GMT:20270122T150000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J554kFjV%2fthU25nNkdJAAAy3CXPtzD2DREHcf13lgkXXA%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CBL: (Groups D101-D115) Facilitator Feedback Meetings (10 mins/per student)
+LOCATION:Details provided in Canvas
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J7G3BococQvYaOITkC6fvXT3hWBKjYy8d3wTTmvqaJF%2flvhFDb1RnTV
+DTSTART;TZID=GMT:20270125T150000Z
+DTEND;TZID=GMT:20270125T170000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J7G3BococQvYaOITkC6fvXT3hWBKjYy8d3o62rsv%2fu8Aw%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Clinical Skills MSK/Derm/Rheum Block Assessment (30 min/stu)
+LOCATION:Rector CSSC, Hamilton Bldg., 3rd & 4th Floors
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J4eRKJSW2VCnhQxt8Bd828Zvoiis3By7DCfgiokNN0HfBnU0NxPHJux
+DTSTART;TZID=GMT:20270125T180000Z
+DTEND;TZID=GMT:20270125T220000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J4eRKJSW2VCnhQxt8Bd828Zvoiis3By7DA8WHjd51GdsA%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MSK/Derm/Rheum Block Review
+LOCATION:Connelly Aud., Hamilton Bldg., 1st Floor
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J6ks98g3pJfdn7QuYyCiDSilv9VAL79xXLufuqwbe5vs%2fZ%2fgmtVr92N
+DTSTART;TZID=GMT:20270126T140000Z
+DTEND;TZID=GMT:20270126T170000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J6ks98g3pJfdn7QuYyCiDSilv9VAL79xXKfVdO0SVA2nA%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Clinical Skills MSK/Derm/Rheum Block Assessment (30 min/stu)
+LOCATION:Rector CSSC, Hamilton Bldg., 3rd & 4th Floors
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J4HzcGKXzNi%2fJ2C1DBWmv6TdCQDJms%2fkORxoUPDDCquwvolL%2b748tk%2b
+DTSTART;TZID=GMT:20270126T180000Z
+DTEND;TZID=GMT:20270126T220000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J4HzcGKXzNi%2fJ2C1DBWmv6TdCQDJms%2fkOTUhIjbmNrAzQ%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Clinical Skills MSK/Derm/Rheum Block Assessment (30 min/stu)
+LOCATION:Rector CSSC, Hamilton Bldg., 3rd & 4th Floors
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J6V9D7kSFtQHgZ4dbuZoemxoyrKQmpRvW0ahe%2fOI4Q%2b2LHGdOI04JIm
+DTSTART;TZID=GMT:20270127T153000Z
+DTEND;TZID=GMT:20270127T220000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J6V9D7kSFtQHgZ4dbuZoemxoyrKQmpRvW36JXl0J9iYGA%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MSK/Derm/Rheum Block Written Exam
+LOCATION:Details provided in Canvas
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J7EgIwvqJ9eg0KKhwU%2fsYHh7A5rVaWSosx%2bZhJ5XSnwBnXtPJ9vZct0
+DTSTART;TZID=GMT:20270129T140000Z
+DTEND;TZID=GMT:20270129T170000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J7EgIwvqJ9eg0KKhwU%2fsYHh7A5rVaWSoszPGkVdj%2fWQBA%3d%3d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SI: (CTR Track) Final Project Presentation (MANDATORY)
+LOCATION:Details provided in Canvas
+DESCRIPTION:Event Url \nhttps://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J45qfrLZyv42DmtyFO0H56jjSXVIlGVIgTlkVyIWWMmHjUjp2Ox0VWE
+DTSTART;TZID=GMT:20270210T180000Z
+DTEND;TZID=GMT:20270210T210000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+DTSTAMP:20261219T221539Z
+CLASS:PUBLIC
+UID:https://emscal.jefferson.edu/MasterCalendar/EventDetails.aspx?data=hHr80o3M7J45qfrLZyv42DmtyFO0H56jjSXVIlGVIgRCb32Jci2GTg%3d%3d
+END:VEVENT
+END:VCALENDAR

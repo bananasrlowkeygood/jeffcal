@@ -1,0 +1,28 @@
+name: Update feed
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [hide.json, filter.py]
+
+permissions:
+  contents: write
+
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 filter.py
+        env:
+          FEED_URL: ${{ secrets.FEED_URL }}
+      - run: |
+          git add jeffmed.ics
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Update feed"
+          git push
